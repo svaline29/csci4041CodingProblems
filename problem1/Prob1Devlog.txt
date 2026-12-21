@@ -1,0 +1,16 @@
+Problem 1 Dev Log
+
+
+Initial Brainstorming:
+
+The Bellman equation for a Tribonacci number N is T(N) = T(N-1) + T(N-2) + T(N-3).
+According to custom, the first three values of the sequence are 0, 1, 1, so T(1) = 0, T(2) = 1, and T(3) = 1. 
+
+My plan is to use an array of size N to hold the values as they are calculated. 
+I will prefill the first three values with 0, 1, 1 and 1, and then start calculating till I reach N.
+
+To make the code as modular as possible, I will have one function that calculates the next Tribonacci number given the last three inputs, and one function that calls the calculator each time and fills the array.
+
+Then there will be one final function that prints the whole sequence out.
+
+
