@@ -1,6 +1,8 @@
 This program finds the Tribonacci sequence, up to a given number N. 
 This N is entered by the user during the run of the program.
 
+I solved this problem using dynamic programming. Starting from the base cases which are the first three values in the sequence, each answer is successively calculated using the last three answers, until the desired N is reached.
+
 The program is made up of three main functions:
 
 calc_next_trib(val1, val2, val3), which calculates the next number given the last three values, and returns it.
