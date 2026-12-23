@@ -19,3 +19,7 @@ Pivot complete:
 
 I now have working code, with the dictionary used to store the names for the different kinds of currency. I still use the values dictionary in the core loop of the algorithm, though it could be switched out for the values array instead, without a change in program function.
 Now I just need to finish the reference.
+
+Reference done:
+
+I have completed the documentation of the program.

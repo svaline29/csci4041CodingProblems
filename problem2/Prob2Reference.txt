@@ -1,0 +1,11 @@
+This program calculates the bills and coins needed to make change as efficiently as possible for a given amount of change, which is input by the user of the program.
+
+It is primarily made up of one function, give_change(cents), which uses a greedy algorithm to find the best change and then prints which coins and bills were used, and how many.
+
+The algorithm works as follows: a variable stores the amount of change yet to be given. An array stores the number of times each coin or bill is used (one place for each kind of bill). 
+While the amount remaining isn't zero, the largest possible bill or coin that can be used without going negative is chosen, and the reamining amount and the change array is updated.
+
+This ensures that the largest currency is used each time and because the larger bills and coins are all multiples of the smaller ones in US currency, this guarentees that the change is optimal.
+
+Then the amounts are printed, using a dictionary to look up the names of each kind of currency, rather than a bunch of if statements.
+
