@@ -1,4 +1,8 @@
 def give_change(cents):
+    '''
+    calculates and prints the amount of coins and bills needed to make change for a given amount of cents.
+    does not return anything, just prints the answer
+    '''
 
     remaining = cents #create a remaining variable so the passed in value doesn't get edited
     change_array = [0]*11 #100$,50$,20$,10$,5$,1$,50c,25c,10c,5c,1c (11 places)
@@ -11,16 +15,18 @@ def give_change(cents):
                 change_array[i] += 1 #increment the change array to track what we use
                 break #break the loop so that we don't start using smaller coins till we are sure that we've used the biggest possible
 
-    print("The change for your amount of " + str(cents) + " cents is:")
-    for k,type in enumerate(change_array):
-        if change_array[k] != 0:
-            print("x" + str(change_array[k]) + " " + values_dict[values_array[k]])
+    print("The change for your amount of " + str(cents) + " cents is:") #text to tell the user what to expect
+    for k in range(len(change_array)): #for each kind of coin
+        if change_array[k] != 0: #if it is used at least once
+            print("x" + str(change_array[k]) + " " + values_dict[values_array[k]]) #print how many times it's used, in a nice format
+    
 
 
 
-
+print("Input the amount of change to be made, in cents:")
+input_cents = int(input())
             
-give_change(554)
+give_change(input_cents)
     
 
 
