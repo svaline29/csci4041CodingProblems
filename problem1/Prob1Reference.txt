@@ -1,0 +1,12 @@
+This program finds the Tribonacci sequence, up to a given number N. 
+This N is entered by the user during the run of the program.
+
+The program is made up of three main functions:
+
+calc_next_trib(val1, val2, val3), which calculates the next number given the last three values, and returns it.
+find_trib_sequence(N), which calculates the full sequence up to the Nth value, and returns it as an array of size N.
+print_trib_sequence(array), which prints out the sequence. I formatted it so that it prints them separated with commas.
+
+The rest of the code is just printing some messages telling the user what the program is, taking the user input, and then running the print function with the output of the find sequence function, called with the user input as N.
+
+

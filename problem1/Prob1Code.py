@@ -31,15 +31,6 @@ def print_trib_sequence(array):
             print(str(array[i]) + ", ", end="")
 
 
-
-
-
-
-
-
-
-
-
 print("Tribonacci Sequence Calculator\n")
 print("\n")
 print("To which N would you like to calculate the sequence? (Must be greater than 3)")
