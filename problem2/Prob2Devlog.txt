@@ -1,0 +1,16 @@
+Problem 2 Dev Log
+
+Brainstorming:
+
+I want to use a greedy algorithm to solve this problem. To make change, the largest dollar or coin amount that can be used should be subtracted from the amount remaining, and added to the change given.
+Because US coins and bills are all multiples of smaller bills, there are no "impossible situations" that this can run into. There will always be a bill or coin available to choose.
+
+My plan is to use an array with a place for each kind of bill or coin (100$ down through 1 cent) to track coins and bills used. Each time the program loops, the algorithm will subtract the largest possible currency from the remaining total, and increment the corresponding entry in the change array.
+
+Then at the end, it will summarize and print the amounts of each kind that was needed.
+
+Pivot to dictionary:
+
+I wrote the code for the calculation of the number of each kind of currency used, and it works, but when I was working on how to display that to the user, i determined that it would be easier to print the amounts of each coin if I used a dictionary to relate the value and the name of the coin. That way I don't need a million if statements, for each kind of currency.
+
+After doing this, I discovered that because the dictionary is now un ordered, to actually save the time, I need an array of the values in the same order as they are in the change array, so that I can iterate through the dictionary using the values as keys.
