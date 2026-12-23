@@ -18,5 +18,10 @@ First hangup:
 I wrote out most of the code and couldn't figure out why my program wasn't working. 
 After a bunch of reading over my program I figured out I wasn't incrementing the counter in the calculation function.
 
-
 I now have the program working now but I need to make the user experience better, and do the documentation. 
+
+Mostly done now: 
+
+I found another big mistake when I was trying larger sequences: I was acciedently feeding the counter values into the calculation function, instead of the previous array values, based on the counter.
+That has been fixed, and I made the print function much nicer.
+
