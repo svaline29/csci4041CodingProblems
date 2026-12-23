@@ -14,3 +14,8 @@ Pivot to dictionary:
 I wrote the code for the calculation of the number of each kind of currency used, and it works, but when I was working on how to display that to the user, i determined that it would be easier to print the amounts of each coin if I used a dictionary to relate the value and the name of the coin. That way I don't need a million if statements, for each kind of currency.
 
 After doing this, I discovered that because the dictionary is now un ordered, to actually save the time, I need an array of the values in the same order as they are in the change array, so that I can iterate through the dictionary using the values as keys.
+
+Pivot complete:
+
+I now have working code, with the dictionary used to store the names for the different kinds of currency. I still use the values dictionary in the core loop of the algorithm, though it could be switched out for the values array instead, without a change in program function.
+Now I just need to finish the reference.
