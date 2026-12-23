@@ -1,6 +1,3 @@
-
-
-
 def calc_next_trib(val1, val2, val3):
     '''
     Function that calculates the next Tribonacci number based on the last three numbers. Assumes inputs are integers.
@@ -15,12 +12,12 @@ def find_trib_sequence(N):
     counter = 4 #start the counter at the 4th entry
     while counter <= N: #until you reach the final value that you wish to find:
         answer_array[counter-1] = calc_next_trib(counter - 2, counter - 3, counter - 4) #fill the next one based on the last three. note that arrays are 0-indexed.
-
+        counter += 1
     return answer_array 
 
 def print_trib_sequence(array):
     for i in range(len(array)):
-        print(array(i))
+        print(array[i])
 
 
 

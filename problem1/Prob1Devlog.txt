@@ -13,4 +13,10 @@ To make the code as modular as possible, I will have one function that calculate
 
 Then there will be one final function that prints the whole sequence out.
 
+First hangup:
 
+I wrote out most of the code and couldn't figure out why my program wasn't working. 
+After a bunch of reading over my program I figured out I wasn't incrementing the counter in the calculation function.
+
+
+I now have the program working now but I need to make the user experience better, and do the documentation. 
